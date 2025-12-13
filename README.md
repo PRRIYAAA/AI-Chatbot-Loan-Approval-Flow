@@ -14,12 +14,12 @@ https://digital-sales-assistant.figma.site/
 <h2 align="center">Project Screenshots</h2>
 
 <p align="center">
-  <img src="images/i1.png" width="180"/>
-  <img src="images/i2.png" width="180"/>
-  <img src="images/i3.png" width="180"/>
-  <img src="images/i4.png" width="180"/>
-  <img src="images/i5.png" width="180"/>
-  <img src="images/i6.png" width="180"/>
+  <img src="i1.png" width="180"/>
+  <img src="i2.png" width="180"/>
+  <img src="i3.png" width="180"/>
+  <img src="i4.png" width="180"/>
+  <img src="i5.png" width="180"/>
+  <img src="i6.png" width="180"/>
 </p>
 
 
