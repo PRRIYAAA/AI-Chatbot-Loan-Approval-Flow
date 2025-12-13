@@ -12,17 +12,35 @@ https://digital-sales-assistant.figma.site/
 
 ## Prototype images
 <h2 align="center">Project Screenshots</h2>
-
 <p align="center">
-  <img src="i1.png" width="180"/>
-  <img src="i2.png" width="180"/>
-  <img src="i3.png" width="180"/>
-  <img src="i4.png" width="180"/>
-  <img src="i5.png" width="180"/>
-  <img src="i6.png" width="180"/>
+  <img src="i1.png" width="200"/><br/>
+  <b>Login Screen</b>
 </p>
 
+<p align="center">
+  <img src="i2.png" width="200"/><br/>
+  <b>Dashboard</b>
+</p>
 
+<p align="center">
+  <img src="i3.png" width="200"/><br/>
+  <b>Dashboard</b>
+</p>
+
+<p align="center">
+  <img src="i4.png" width="200"/><br/>
+  <b>Dashboard</b>
+</p>
+
+<p align="center">
+  <img src="i5.png" width="200"/><br/>
+  <b>Dashboard</b>
+</p>
+
+<p align="center">
+  <img src="i6.png" width="200"/><br/>
+  <b>Dashboard</b>
+</p>
 
 ## Objective
 
