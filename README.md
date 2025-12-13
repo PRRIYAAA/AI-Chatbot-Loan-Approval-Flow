@@ -7,6 +7,11 @@ This project introduces a transformative **AI-Driven Loan Sales Chatbot** design
 By leveraging an **Agentic AI architecture** with multi-agent orchestration, the system handles the entire loan lifecycle from the first customer query to eligibility checks, underwriting, and instant loan sanction.
 
 ---
+## Prototype Link
+  This is a code bundle for AI Chatbot Loan Approval Flow. The original project is available at https://www.figma.com/design/5jVlr5WqyVDj0rctoxAlj6/AI-Chatbot-Loan-Approval-Flow.
+
+## Prototype images
+(https://sudden-beige-rul3ermtk2-ektu5y03jv.edgeone.dev/)
 
 ## Objective
 
