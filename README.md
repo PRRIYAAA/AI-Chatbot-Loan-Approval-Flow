@@ -11,8 +11,16 @@ By leveraging an **Agentic AI architecture** with multi-agent orchestration, the
 https://digital-sales-assistant.figma.site/
 
 ## Prototype images
-## 🔗 Prototype Link
-[View Prototype](https://digital-sales-assistant.figma.site/)
+<h2 align="center">Project Screenshots</h2>
+
+<p align="center">
+  <img src="images/i1.png" width="180"/>
+  <img src="images/i2.png" width="180"/>
+  <img src="images/i3.png" width="180"/>
+  <img src="images/i4.png" width="180"/>
+  <img src="images/i5.png" width="180"/>
+  <img src="images/i6.png" width="180"/>
+</p>
 
 
 
