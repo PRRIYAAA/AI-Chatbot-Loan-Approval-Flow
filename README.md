@@ -12,13 +12,12 @@ https://digital-sales-assistant.figma.site/
 
 ## Prototype images
 <h2 align="center">Project Screenshots</h2>
-<h2 align="center">Project Screenshots</h2>
 
 <table align="center">
   <tr>
     <td align="center">
       <img src="i1.png" width="200"/><br/>
-      <b>Login Screen</b>
+      <b>Start Screen</b>
     </td>
     <td align="center">
       <img src="i2.png" width="200"/><br/>
@@ -26,21 +25,21 @@ https://digital-sales-assistant.figma.site/
     </td>
     <td align="center">
       <img src="i3.png" width="200"/><br/>
-      <b>Dashboard</b>
+      <b>Master Agent</b>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="i4.png" width="200"/><br/>
-      <b>Dashboard</b>
+      <b>Verification Agent</b>
     </td>
     <td align="center">
       <img src="i5.png" width="200"/><br/>
-      <b>Dashboard</b>
+      <b>Sanction Letter preview</b>
     </td>
     <td align="center">
       <img src="i6.png" width="200"/><br/>
-      <b>Dashboard</b>
+      <b>Final Sanction Letter</b>
     </td>
   </tr>
 </table>
