@@ -86,23 +86,15 @@ The chatbot autonomously manages the end-to-end loan sales workflow within a sin
 ## Prototype Screens
 
 ### Chatbot Home Interface
-
-![Chatbot Home](docs/prototypes/chatbot_home.png)
 *Initial conversational interface for customer interaction*
 
 ### KYC & Verification Flow
-
-![KYC Flow](docs/prototypes/kyc_flow.png)
 *Real-time identity and document verification*
 
 ### Eligibility & Underwriting
-
-![Eligibility Check](docs/prototypes/eligibility_check.png)
 *Credit score and eligibility assessment screen*
 
 ### Loan Sanction Output
-
-![Sanction Letter](docs/prototypes/sanction_letter.png)
 *Instant digital loan approval letter*
 
 ---
